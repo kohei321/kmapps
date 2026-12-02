@@ -55,7 +55,7 @@
 <main class="wrap">
   <p class="eyebrow">TempuraApps</p>
   <h1>Koyomaru Privacy Policy</h1>
-  <p class="updated">Last updated: November 19, 2026</p>
+  <p class="updated">Last updated: December 2, 2026</p>
   <p class="lang"><a href="index.html">About the app</a> · <a href="support.html">Support</a> · <a href="../privacy.html" lang="ja" hreflang="ja">日本語</a></p>
   <p class="lead">Koyomaru (&ldquo;the App&rdquo;) is provided by TempuraApps (&ldquo;we&rdquo;). This policy explains how the App handles user information.</p>
 
@@ -72,11 +72,13 @@
     <li>Installing, opening, or updating the App, and moving it to the foreground or background</li>
     <li>Finishing the first-run introduction, and the result of the calendar access request (granted, denied, restricted, Add Events Only, or not yet answered)</li>
     <li>Changing the month (by swiping or with the Today button)</li>
-    <li>Tapping a date to open that day&rsquo;s list (where it was opened from, and a bucket for the number of events that day: 0, 1&ndash;3, 4&ndash;9, or 10 or more)</li>
+    <li>Tapping a day in the month view (its date, a label, and so on) to open that day&rsquo;s list (where it was opened from, and a bucket for the number of events that day: 0, 1&ndash;3, 4&ndash;9, or 10 or more)</li>
     <li>Opening an event&rsquo;s details (whether it is all-day, whether it repeats, and whether it can be edited)</li>
     <li>Opening the event editor (new or existing event, and where it was opened from), and how it ended (saved, cancelled, or deleted)</li>
     <li>Changing the day the week starts on (Sunday or Monday)</li>
     <li>Changing the appearance (Auto, Light, or Dark)</li>
+    <li>Opening Koyomaru by tapping a widget (which kind of widget it was)</li>
+    <li>The App calling for the iPhone&rsquo;s review request (only the fact that it was called; we cannot tell what rating or review you gave, or whether the request screen actually appeared)</li>
   </ul>
   <p>Nothing beyond this is sent. We never send event titles, dates, times, locations, or notes; whether an event has invitees; calendar or account names; label colors; search terms; or recent titles &mdash; the values that can be sent are limited to numbers, true/false, and a fixed set of options, so <strong>text you typed is never included</strong>. Analytics features that could pick up event contents &mdash; rage-click detection, which would send on-screen text, and Surveys &mdash; are disabled.</p>
   <p>Technical information automatically attached by PostHog may also be included: the App version, your OS type and version, your device type, and the App&rsquo;s display language. Your time zone is stripped before sending, because it can be used to infer your approximate region. IP addresses are configured to be discarded on the analytics side, and we have specified that no region or location be inferred from them. Finer locations such as your city or your coordinates are never collected. None of this is intended to identify a specific individual, and none of it is linked to an account. The data is stored in the EU region.</p>
@@ -103,8 +105,10 @@
     <li>Recent titles (titles of events you saved, up to 30)</li>
     <li>The month and date you were last viewing</li>
     <li>Whether you have finished the first-run introduction, and whether you have closed the import hint in the month view</li>
+    <li>A file shared with the widget (inside the App Group &ldquo;group.com.koheimitsui.Koyomaru&rdquo;): a copy of settings the App hands to the widget, such as the day the week starts on, Show Birthdays, the rokuyo display setting, whether the lock is on, the theme color, the label color table above, and the state of calendar access &mdash; whatever the widget needs to draw itself. It does not include event titles, dates and times, locations, or notes</li>
   </ul>
   <p>The anonymous identifiers described in sections 3 and 4 are also stored on your device (they are used for sending as described in those sections).</p>
+  <p>The widget reads your events directly from your iPhone calendars, on your device, and shows them (it uses the access you granted to the App and never asks for permission itself). The widget itself sends no information to us or to external services and performs no usage analytics. Note that event names and times shown on a widget may remain on the Home Screen until the widget updates (for what happens when you turn on the app lock, see <a href="support.html#widget-lock">Support</a>).</p>
   <p>If you use a whole-device backup (such as iCloud Backup), your iPhone may include this information in that backup.</p>
 
   <h2>7. Importing from another calendar (.ics files)</h2>
