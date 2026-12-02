@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TempuraApps | Koyomaru — Your days, easier to see.</title>
-<meta name="description" content="A month-view calendar that shows your whole month at a glance. Events from your iPhone calendars appear as colored labels in the grid. No account needed. Koyomaru never sends your event details anywhere.">
+<meta name="description" content="A month-view calendar that shows your whole month at a glance. Events from your iPhone calendars appear as colored labels in the grid. No account needed. Koyomaru does not send your event content to the developer’s servers.">
 <meta name="theme-color" content="#FFFCF9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151517" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://tempuraapps.github.io/koyomaru/en/">
@@ -258,16 +258,16 @@
           <p>Pick a label color for each event from 20 colors. The color you pick lives only in Koyomaru; it doesn&rsquo;t change how other calendar apps show the event.</p>
         </li>
         <li class="koma">
-          <h3 class="koma-label" style="--c:#16808A">Tap for details</h3>
-          <p>Tap a label to open that event&rsquo;s details, or tap a date to see that day&rsquo;s list. From the details you can edit, duplicate, or delete the event. In the list, swipe left on an event and tap Delete to delete it; you can Undo right after (except for repeating events and events with invitees).</p>
+          <h3 class="koma-label" style="--c:#16808A">Tap a day for its list</h3>
+          <p>In the month view, tap anywhere in a day &mdash; a label, an empty spot, the date, or &ldquo;+3&rdquo; &mdash; to open that day&rsquo;s list. Open an event&rsquo;s details by tapping it in the list. From the details you can edit, duplicate, or delete the event. In the list, swipe left on an event and tap Delete to delete it; you can Undo right after (except for repeating events and events with invitees).</p>
         </li>
         <li class="koma">
           <h3 class="koma-label" style="--c:#24854B">Just the fields you need</h3>
-          <p>Title, Location or Note, color, all-day, start and end, repeat, alert, and notes. Add an event by touching and holding a date or with the + at the bottom right. Titles you&rsquo;ve entered before come up as suggestions. Saved events go into your iPhone calendar, so other calendar apps show them too.</p>
+          <p>Title, Location or Note, color, all-day, start and end, repeat, alert, and notes. Add an event by touching and holding a date or with the + at the bottom right. Repeat daily, weekly, monthly, and more, or set your own days and interval. Titles you&rsquo;ve entered before come up as suggestions. Saved events go into your iPhone calendar, so other calendar apps show them too.</p>
         </li>
         <li class="koma">
           <h3 class="koma-label" style="--c:#C94A33">Drag to another day</h3>
-          <p>Touch and hold an event&rsquo;s label, then drag it to another day to move it there. The time stays the same. Right after, a bar at the bottom offers Undo and Make a Copy, which keeps the event on the original day as well. (For a repeating event, you choose what to move when you drop it.)</p>
+          <p>Touch and hold an event&rsquo;s label, then drag it to another day to move it there. You can do the same from a day&rsquo;s list or an event&rsquo;s details screen (except for details opened from Search). The time stays the same. Right after, a bar at the bottom offers Undo and Duplicate Instead, which keeps the event on the original day as well (not offered for some events, such as repeating events and events with invitees). For a repeating event, you choose what to move when you drop it. Holidays, birthdays, and events in read-only calendars can&rsquo;t be moved, and an event with invitees asks for confirmation first. See <a href="./support.html#move-event">Support</a> for details.</p>
         </li>
         <li class="koma">
           <h3 class="koma-label" style="--c:#4B57C2">Search and jump</h3>
@@ -282,6 +282,10 @@
           <p>Week Starts On (Sunday or Monday), Appearance (Auto, Light, Dark), Show Birthdays, Expand Busy Weeks, and Button Position (Right or Left).</p>
         </li>
         <li class="koma">
+          <h3 class="koma-label" style="--c:#2F6BC9">Today widget</h3>
+          <p>Add the small Today widget to your Home Screen to see today&rsquo;s date and your upcoming events at a glance. It&rsquo;s free. Tap it to open that day&rsquo;s list. While the app lock is on, the widget hides event names and times and shows only colors and a count (names and times may remain until the widget updates). See &ldquo;Add a Widget&rdquo; in the app&rsquo;s Settings, or <a href="./support.html#widget-add">Support</a>, for how to add it.</p>
+        </li>
+        <li class="koma">
           <h3 class="koma-label" style="--c:#7449B8">Lock and import</h3>
           <p>Lock the app with Face ID, Touch ID, or your passcode. While locked, your events stay hidden in the app switcher, too. Events from Google Calendar and similar services appear once you add the account in iPhone Settings. Events that live only inside another calendar app can be imported from an .ics file.</p>
         </li>
@@ -292,9 +296,9 @@
   <section class="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
       <div class="privacy-box">
-        <h2 id="privacy-h">Koyomaru never sends your event details anywhere.</h2>
-        <p>What you see are the events in your iPhone calendars. There&rsquo;s no Koyomaru account or server that holds your events. Koyomaru never sends event titles, dates and times, locations, or notes anywhere.</p>
-        <p>It does connect to outside services for anonymous usage analytics that help improve the app (PostHog) and for checking purchase status (RevenueCat), but what it sends is the kind of action, the option chosen, an anonymous identifier, and technical information such as the app and OS version &mdash; never your event details. Syncing with accounts such as iCloud or Google is done by your iPhone&rsquo;s Calendar, not by Koyomaru. For details, see the <a href="./privacy.html">Privacy Policy</a>.</p>
+        <h2 id="privacy-h">Koyomaru does not send your event content to the developer&rsquo;s servers.</h2>
+        <p>What you see are the events in your iPhone calendars. There&rsquo;s no Koyomaru account or server that holds your events. Koyomaru does not send your event content (titles, dates and times, locations, and notes) to the developer&rsquo;s servers. Your events sync according to your calendar account settings.</p>
+        <p>Koyomaru does send some information to outside services, for usage analytics that help improve the app (PostHog) and for checking purchase status (RevenueCat). What it sends is the kind of action, the option chosen, an identifier randomly generated on your device, and details such as the app and OS version &mdash; never your event content. For details, see the <a href="./privacy.html">Privacy Policy</a>.</p>
       </div>
     </div>
   </section>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TempuraApps | Koyomaru Support</title>
-<meta name="description" content="Support for Koyomaru, an iPhone app by TempuraApps. Frequently asked questions about showing calendars, adding and editing events, display settings, the app lock, and moving your data, plus requirements and how to contact us.">
+<meta name="description" content="Support for Koyomaru, an iPhone app by TempuraApps. Frequently asked questions about showing calendars, adding and editing events, display settings, the app lock, the widget, and moving your data, plus requirements and how to contact us.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://tempuraapps.github.io/koyomaru/en/support.html">
@@ -59,7 +59,7 @@
   <p class="eyebrow">TempuraApps</p>
   <h1>Koyomaru Support</h1>
   <p class="lang"><a href="index.html">About the app</a> · <a href="privacy.html">Privacy Policy</a> · <a href="../support.html" lang="ja" hreflang="ja">日本語</a></p>
-  <p class="lead">Koyomaru lays out the events in your iPhone calendars in an easy-to-read month view. Below are answers to the questions we hear most, such as how to add calendars and how to move from another app. The basic gestures are also listed in the app under Settings &gt; About &gt; &ldquo;Gestures &amp; Tips&rdquo; (&ldquo;Help&rdquo; just below it opens this page). If something isn&rsquo;t answered here, please get in touch.</p>
+  <p class="lead">Koyomaru lays out the events in your iPhone calendars in an easy-to-read month view. Below are answers to the questions we hear most, such as how to add calendars and how to move from another app. The basic gestures are also listed in the app under Settings &gt; About &gt; &ldquo;How to Use&rdquo; (&ldquo;Help&rdquo; just below it opens this page). If something isn&rsquo;t answered here, please get in touch.</p>
 
   <h2>Contact</h2>
   <div class="contact">
@@ -74,8 +74,16 @@
   <h4>I want to see my Google Calendar events</h4>
   <p>On your iPhone, go to Settings &gt; Apps &gt; Calendar &gt; Calendar Accounts and add your Google account, and its events show up in Koyomaru as they are. (If you can&rsquo;t find it, type &ldquo;Calendar&rdquo; into the search field in Settings.) You don&rsquo;t need to sign in to Google inside Koyomaru. The same goes for accounts from other calendar services. Your iPhone handles syncing for those events.</p>
 
-  <h4>My events don&rsquo;t show up / it says &ldquo;No Access to Calendars&rdquo;</h4>
-  <p>In your iPhone&rsquo;s Settings, set Koyomaru&rsquo;s access to Calendars to &ldquo;Full Access.&rdquo; You can get there with &ldquo;Open Settings&rdquo; in Koyomaru. With &ldquo;Add Events Only,&rdquo; the app can&rsquo;t read your events.</p>
+  <h4 id="events-missing">I added my account, but my events don&rsquo;t appear</h4>
+  <p>If events still don&rsquo;t appear after you add an account on your iPhone, check the following.</p>
+  <ul>
+    <li><strong>Calendars are off for the account</strong> &mdash; In Settings &gt; Apps &gt; Calendar &gt; Calendar Accounts, select the account and turn on its calendars.</li>
+    <li><strong>Some calendars are missing</strong> &mdash; Shared calendars may need to be turned on for syncing to your iPhone on the service&rsquo;s side.</li>
+    <li><strong>Just added the account</strong> &mdash; Syncing can take a little while. Wait a bit, then open the app again.</li>
+  </ul>
+
+  <h4>My events don&rsquo;t show up / it says &ldquo;No Access to Calendars&rdquo; or &ldquo;Can&rsquo;t View Events&rdquo;</h4>
+  <p>In your iPhone&rsquo;s Settings, set Koyomaru&rsquo;s access to Calendars to &ldquo;Full Access.&rdquo; You can get there with &ldquo;Open iPhone Settings&rdquo; in Koyomaru. With &ldquo;Add Events Only,&rdquo; the app can&rsquo;t read your events.</p>
 
   <h4>I want to see holidays</h4>
   <p>If your iPhone calendars include a holiday calendar (such as a national holidays calendar), holidays appear as red labels and their dates turn red. Koyomaru treats all-day events as holidays when they are in a subscribed calendar whose name contains &ldquo;holiday&rdquo; (or &ldquo;祝日&rdquo; in Japanese). Every all-day event in that calendar is treated the same way, so observances that aren&rsquo;t days off also appear in red. If holidays don&rsquo;t appear, check that a holiday calendar has been added to your iPhone calendars. Koyomaru has no holiday data of its own.</p>
@@ -90,7 +98,7 @@
   <p>Yes. Koyomaru shows every event in your iPhone calendars. There&rsquo;s no option to choose which calendars to show.</p>
 
   <h4>What does &ldquo;+3&rdquo; mean?</h4>
-  <p>It&rsquo;s the number of events that didn&rsquo;t fit on that day. Tap the date to see every event for that day.</p>
+  <p>It&rsquo;s the number of events that didn&rsquo;t fit on that day. Tap anywhere in that day &mdash; the +3, the date, or a label &mdash; to open a list of every event for that day.</p>
 
   <h4>How do I move to another month?</h4>
   <p>Swipe left or right for the next or previous month. Tap the month at the top, or the calendar button at the bottom, to open &ldquo;Go to Month,&rdquo; where you step through the years and pick one of the 12 months. Tap Today to return to today&rsquo;s month. Each time you launch the app, it starts on today&rsquo;s month (it also returns there when you come back after 30 minutes or more away).</p>
@@ -98,25 +106,25 @@
   <h3>Adding and editing events</h3>
 
   <h4>How do I add an event?</h4>
-  <p>Tap the + at the bottom right, or touch and hold a date, and choose &ldquo;Timed Event&rdquo; or &ldquo;All-Day Event.&rdquo; You can enter a title, Location or Note, label color, all-day, start and end, repeat, alert, and notes.</p>
+  <p>Tap the + at the bottom right, or touch and hold a date, and choose &ldquo;Timed Event&rdquo; or &ldquo;All-Day Event.&rdquo; You can enter a title, Location or Note, color, all-day, start and end, repeat, alert, and notes.</p>
 
   <h4>What goes in &ldquo;Location or Note&rdquo;?</h4>
   <p>It&rsquo;s a single line under the title for a place or a short note. It&rsquo;s saved as the event&rsquo;s location in your iPhone calendar, so other calendar apps show it as the location. A location entered in another app shows up here, too. It appears in the day&rsquo;s list, the event details, and search results, not on the month labels. There&rsquo;s no map or address search.</p>
 
   <h4>Which calendar do new events go into?</h4>
-  <p>The calendar set as the Default Calendar on your iPhone (if that calendar can&rsquo;t be written to, another calendar that can). You can&rsquo;t choose a different calendar inside Koyomaru. Saved events also show up in other calendar apps.</p>
+  <p>The calendar set as the Default Calendar on your iPhone (if that calendar can&rsquo;t be written to, another calendar that can). You can&rsquo;t choose a different calendar inside Koyomaru (the one exception is importing an .ics file, where you choose the destination on the confirmation screen). Saved events also show up in other calendar apps. To change it, go to Settings &gt; Apps &gt; Calendar on your iPhone.</p>
 
   <h4>I want to change a label color</h4>
-  <p>In the event editor, tap the color circle to the left of the title and choose Auto or one of 20 colors. The color is saved only in Koyomaru and doesn&rsquo;t change how other calendar apps show the event. Events left on Auto are shown in the color closest to their calendar&rsquo;s color.</p>
+  <p>In the event editor, tap the Color row and choose Match Calendar or one of 20 colors. The color is saved only in Koyomaru and doesn&rsquo;t change how other calendar apps show the event. Events set to Match Calendar are shown in the color closest to their calendar&rsquo;s color.</p>
 
-  <h4>I want to move an event to another day</h4>
-  <p>Touch and hold a label in the month view, then drag it to another day to move it there (an event in a day&rsquo;s list can be dragged onto a date the same way). The time and length don&rsquo;t change. Right after, a bar at the bottom offers &ldquo;Undo&rdquo; and &ldquo;Make a Copy,&rdquo; which keeps the event on the original day as well. Pause near the left or right edge of the month to go to the previous or next month. For a repeating event, you choose &ldquo;Move This Event Only,&rdquo; &ldquo;Move All Future Events,&rdquo; or &ldquo;Duplicate to This Day&rdquo; when you drop it, and Undo isn&rsquo;t offered if you move it. An event with invitees asks for confirmation before it moves, and Undo and Make a Copy aren&rsquo;t offered afterward.</p>
+  <h4 id="move-event">I want to move an event to another day</h4>
+  <p>Touch and hold a label in the month view, then drag it to another day to move it there. You can also touch and hold an event in a day&rsquo;s list, or the title area at the top of an event&rsquo;s details, and drag it onto a date the same way (except for details opened from Search). The time and length don&rsquo;t change. Right after, a bar at the bottom offers &ldquo;Undo&rdquo; and &ldquo;Duplicate Instead,&rdquo; which keeps the event on the original day as well. Pause near the left or right edge of the month to go to the previous or next month. For a repeating event, you choose &ldquo;Move This Event Only,&rdquo; &ldquo;Move All Future Events,&rdquo; or &ldquo;Duplicate to This Day&rdquo; when you drop it, and Undo isn&rsquo;t offered if you move it. An event with invitees asks for confirmation before it moves, and Undo and Duplicate Instead aren&rsquo;t offered afterward.</p>
 
   <h4>Some events can&rsquo;t be edited</h4>
   <p>Holidays, birthdays, and events in read-only calendars (such as subscribed calendars) can&rsquo;t be edited, moved, or deleted.</p>
 
   <h4>What happens when I change or delete a repeating event?</h4>
-  <p>When saving or deleting, you choose whether it applies to this event only or to all future events. If you change the repeat rule itself, the change applies to all future events. The repeat options are Daily, Weekly, Every 2 weeks, Monthly, and Yearly. A more detailed repeat rule made in another app is kept as it is (&ldquo;Keep current&rdquo;).</p>
+  <p>When saving or deleting, you choose whether it applies to this event only or to all future events. If you change the repeat rule itself, the change applies to all future events. The repeat options are Daily, Weekly, Every 2 weeks, Monthly, Yearly, and &ldquo;Custom&hellip;,&rdquo; where you can set the interval, the days of the week, a day of the month or a rule like &ldquo;the second Tuesday,&rdquo; and an end (a date or a number of times). A repeat rule made in another app that Koyomaru can&rsquo;t express is kept as it is (&ldquo;Keep Current Setting&rdquo;).</p>
 
   <h4>Will I get alerts?</h4>
   <p>If you set an alert on an event (At time of event, 5, 10, or 30 minutes before, 1 hour before, or 1 day before), it arrives as an iPhone Calendar notification. Koyomaru never sends notifications itself and never asks for notification permission.</p>
@@ -139,7 +147,7 @@
   <p>With weeks starting on Monday, Koyomaru follows ISO 8601 (week 1 is the week with the year&rsquo;s first Thursday). With weeks starting on Sunday, week 1 is the week that contains January 1.</p>
 
   <h4>I want to use dark mode</h4>
-  <p>Choose Auto, Light, or Dark in Settings &gt; Theme.</p>
+  <p>Choose Auto, Light, or Dark in Settings &gt; Theme &gt; &ldquo;Appearance.&rdquo;</p>
 
   <h4>Busy weeks are cramped and hard to read</h4>
   <p>Turn on Settings &gt; Display &gt; &ldquo;Expand Busy Weeks&rdquo; to make weeks with many events taller.</p>
@@ -158,19 +166,42 @@
   <h4>I can&rsquo;t turn on the lock / it turned itself off</h4>
   <p>The lock can&rsquo;t be used unless your iPhone has a passcode set. If you remove the passcode later, the lock turns itself off so you aren&rsquo;t locked out.</p>
 
+  <h3>Widget</h3>
+
+  <h4 id="widget-add">I want to add the widget</h4>
+  <p>There is a small Today widget (free). Touch and hold the Koyomaru icon on the Home Screen and tap Edit Home Screen, then tap the Edit button in the top-left corner and choose Add Widget. Choose Koyomaru from the list (use the search field if you can&rsquo;t find it), swipe to the small Today size, tap Add Widget, and then tap Done in the top-right corner. The app&rsquo;s Settings &gt; Add a Widget has the same steps with pictures.</p>
+
+  <h4>What does the widget show?</h4>
+  <p>Today&rsquo;s date and the rest of today&rsquo;s events (including one in progress). A timed event disappears once it ends. It shows &ldquo;No Events&rdquo; when there are none and &ldquo;Nothing more today&rdquo; when they&rsquo;re all over, and events that don&rsquo;t fit are summed up as &ldquo;N more.&rdquo; Birthdays, and rokuyo (when the app is in Japanese), follow the app&rsquo;s settings. Tap the widget to open Koyomaru on that day&rsquo;s list. If calendar access hasn&rsquo;t been allowed, it says &ldquo;Open Koyomaru to check calendar access&rdquo; (the widget never asks for permission itself).</p>
+
+  <h4>The widget doesn&rsquo;t update</h4>
+  <p>After you add or change an event, it can take a little while to show up on the widget. iPhone decides when widgets update, so a change may not appear right away.</p>
+
+  <h4 id="widget-large">Does the large widget show events?</h4>
+  <p>You can also add the large Whole Month widget, but showing events on it is a Koyomaru Pro feature. Pro can&rsquo;t be purchased in the current version, so it shows a calendar of dates only.</p>
+
+  <h4 id="widget-lock">What happens to the widget when I turn on the app lock?</h4>
+  <p>When you turn on the lock in Settings &gt; Lock &amp; Data, the widget stops showing event names and times and shows only each event&rsquo;s color and a count. Until the widget updates, though, what it showed before (event names and times) may remain. To hide everything right away, remove the widget from the Home Screen before you turn the lock on. If you have the widget on your Home Screen, the app shows you the same notice once before the lock turns on. Colors and counts stay visible even while the lock is on.</p>
+
+  <h4>Can the widget be seen while my iPhone is locked?</h4>
+  <p>There is no Lock Screen widget. Whether a Home Screen widget appears in places such as Today View on a locked iPhone follows your iPhone&rsquo;s settings (Face ID &amp; Passcode &gt; Allow Access When Locked). When it does appear, it looks the same as on the Home Screen. If you don&rsquo;t want events visible while locked, review that iPhone setting or remove the widget. Koyomaru&rsquo;s lock is the check made when you open the app; it is separate from your iPhone&rsquo;s screen lock.</p>
+
   <h3>Switching apps and your data</h3>
 
   <h4>I want to move from another calendar app</h4>
-  <p>Events in accounts such as Google Calendar show up as soon as you add the account in your iPhone&rsquo;s Settings (see &ldquo;I want to see my Google Calendar events&rdquo; above). For events that exist only inside the other app, export them from that app as an .ics file, then import it in Koyomaru with Settings &gt; Lock &amp; Data &gt; &ldquo;Move from Another Calendar&rdquo; &gt; &ldquo;Import .ics File.&rdquo;</p>
+  <p>Events in accounts such as Google Calendar show up as soon as you add the account in your iPhone&rsquo;s Settings (see &ldquo;I want to see my Google Calendar events&rdquo; above). For events that exist only inside the other app, export them from that app as an .ics file (see <a href="#ics-export">&ldquo;How to export an .ics file&rdquo;</a>), then import it in Koyomaru with Settings &gt; Lock &amp; Data &gt; &ldquo;Import from Other Calendars&rdquo; &gt; &ldquo;Import .ics File.&rdquo;</p>
+
+  <h4 id="ics-export">How to export an .ics file</h4>
+  <p>Each app exports differently. Look in that app&rsquo;s settings or menus for an item such as &ldquo;Export&rdquo; or &ldquo;.ics.&rdquo; Save the exported file in the Files app, then choose it with &ldquo;Import .ics File&rdquo; in Koyomaru (one file at a time). If you get a .zip file, tap it in the Files app to open it, then choose the .ics file inside. Events in an app that can&rsquo;t export to .ics can&rsquo;t be moved to Koyomaru. Events synced through an account, such as Google Calendar, don&rsquo;t need to be exported; they appear once you add the account on your iPhone.</p>
 
   <h4>What comes in with an .ics import?</h4>
-  <p>Titles, dates and times, whether an event is all-day, notes, and repeats. Locations and alerts aren&rsquo;t imported. You can check the number of events before they are added. Imported events go into your iPhone&rsquo;s Default Calendar.</p>
+  <p>Titles, dates and times, whether an event is all-day, locations (they go into &ldquo;Location or Note&rdquo;), notes, and repeats. Alerts aren&rsquo;t imported. Before anything is added, you can check the number of events, their date range, and the calendar they&rsquo;ll go into. You choose the destination on the confirmation screen, from the calendars that can be written to (it starts on your iPhone&rsquo;s Default Calendar, or, if that can&rsquo;t be written to, another calendar that can; if only one calendar can be written to, that one is used; your choice isn&rsquo;t remembered, so the next import picks its starting calendar by the same rule). For ordinary new events, you can&rsquo;t choose the calendar inside Koyomaru. There&rsquo;s no way to undo an import all at once.</p>
 
   <h4>Do repeating events come in as repeating?</h4>
-  <p>Simple repeats with no end &mdash; daily, weekly, every 2 weeks, monthly, or yearly &mdash; come in as repeating events (including weekly repeats on one specified weekday). Repeats with an end date or a count, several weekdays, rules like &ldquo;the second Tuesday,&rdquo; or individual occurrences removed or changed are added as their first occurrence only, and the confirmation screen shows how many are affected. A repeating event whose first occurrence itself was removed or changed can&rsquo;t be added; the number of those is shown as well.</p>
+  <p>Repeats that Koyomaru can express (including &ldquo;Custom&hellip;&rdquo;) come in as repeating events, along with their interval, days of the week, rules like &ldquo;the second Tuesday,&rdquo; and an end date or count. Repeats with excluded dates (occurrences taken out) or changed occurrences also come in as repeating events when they meet the conditions: the excluded occurrences are removed, and each changed occurrence is added as a separate event. Anything else (such as rules Koyomaru can&rsquo;t express) is added as its first occurrence only, and the confirmation screen shows how many are affected. A repeating event whose first occurrence itself was excluded or changed can&rsquo;t be added; the number of those is shown as well. If an excluded date may not have been removed, the result screen asks you to check your calendar.</p>
 
   <h4>What happens if I import the same file again?</h4>
-  <p>Events that already exist in your iPhone calendar (same title, dates, and times) aren&rsquo;t added again. If some failed partway through, importing again adds only the rest.</p>
+  <p>Koyomaru compares the title, dates and times (including whether the event is all-day and its time zone), location, notes, repeat, and so on with the events already in your iPhone calendars, and doesn&rsquo;t add an event it judges to be the same. If something differs, or it can&rsquo;t be judged, the event may be added as a separate one. Excluded dates of a repeating event aren&rsquo;t compared: if a series with the same title, time, and repeat rule already exists, the incoming one is treated as the same even if its excluded dates differ, so it isn&rsquo;t added and its excluded dates aren&rsquo;t applied. When there are several identical events, only as many as your iPhone already has are counted as existing. If some failed partway through, importing again adds the ones that don&rsquo;t yet have a matching event (if the file has other events with the same title and dates and times, there&rsquo;s no way to tell which ones were the rest).</p>
 
   <h4>What happens to my events when I change iPhones?</h4>
   <p>Your events live in your iPhone calendars (accounts such as iCloud or Google), so they appear on your new iPhone when you use the same accounts. Label colors, settings, and recent titles are stored on the device, so they may not carry over.</p>
