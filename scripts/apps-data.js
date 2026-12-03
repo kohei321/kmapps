@@ -50,7 +50,7 @@ const apps = [
     en: ['TASTOCK', 'A record of unusual seasonings', "Bring a flavor you don't know yet to everyday cooking."]
   },
   {
-    slug: 'kajidori', category: 'life', comingSoon: true,
+    slug: 'kajidori', category: 'life',
     ja: ['カジドリ', '家事分担アプリ', '家事を分けて、時間でまわす。'],
     en: ['Kajidori', 'A chore-splitting app', 'Split the chores, run them by time.']
   },
